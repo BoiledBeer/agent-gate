@@ -8,9 +8,9 @@
 ## Ruff 관문 기록
 
 ```text
-hook: "hook_name":"PostToolUse:Write","stderr":"","exit_code":0,"outcome":"success"
-pre-commit: ruff check....................Passed / ruff format....................Passed
-CI Quality (06de7ea): success
+{"type":"system","subtype":"hook_response","hook_id":"b249a049-911f-42da-8871-59581736e16f","hook_name":"PostToolUse:Write","hook_event":"PostToolUse","output":"","stdout":"","stderr":"","exit_code":0,"outcome":"success","uuid":"5947a0ce-652f-4a32-bc0e-5d6e3bad61c2","session_id":"59943f73-14a7-45c7-a382-47c15a12b605"}
+ruff check...............................................................Passed
+ruff format..............................................................Passed
 ```
 잡힌 위반 없음.
 
