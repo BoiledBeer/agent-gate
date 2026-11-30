@@ -12,7 +12,6 @@ hook: "hook_name":"PostToolUse:Write","stderr":"","exit_code":0,"outcome":"succe
 pre-commit: ruff check....................Passed / ruff format....................Passed
 CI Quality (06de7ea): success
 ```
-
 잡힌 위반 없음.
 
 ## 사람 검수 코멘트
